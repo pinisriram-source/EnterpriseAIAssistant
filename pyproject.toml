@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
     "boto3==1.37.38",
+    "dotenv>=0.9.9",
     "fastapi==0.115.12",
     "glassflow-rius>=1.6.0",
     "httpx==0.28.1",
